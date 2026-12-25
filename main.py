@@ -1,14 +1,19 @@
-"""One Image: Grandpa Napping Through His Own Birthday Surprise.
+"""One Image: Grandpa Napping Through the Surprise.
 
 Writes the entry image to /output/entry.png using only the Python
 standard library, so it runs in a bare scoring environment.
 
-The image: grandpa sound asleep in his favorite armchair at the exact
-center of the frame while his family freezes mid-surprise around him --
-cake with lit candles leaning in, son mid-leap, grandkids with party
-poppers and balloons. The second-look gag: his snore visibly bends
-every candle flame and curling party ribbon sideways, away from him,
-and the TV remote is still loosely gripped in his hand.
+The image: night in a suburban backyard. A flying saucer hovers over
+the lawn, its tractor beam lifting everything in the yard -- the
+garden gnome, the barbecue grill, the mailbox, the patio umbrella,
+the flower pots, the dog paddling its legs in mid-air, even the
+neighbor in his pajamas still clutching his coffee mug. Everything
+rises except grandpa, who stays exactly where he was: snoring in his
+striped lawn chair in a warm pool of porch light, newspaper slipped
+onto the grass, glasses down his nose, utterly unbothered. The
+surprise came for the whole yard and skipped the one man asleep in
+the middle of it. Second-look detail: his iced tea sits untouched on the
+porch step, not even rippling, while the mailbox floats past it.
 
 The bundled entry.png is 768x768 so the PNG stays under the 1 MiB gate
 without palette quantization artifacts.
