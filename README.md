@@ -19,7 +19,9 @@ to rescue the runaway cake, mouths open between the shout of
 "surprise!" and a desperate shush so they do not wake him. The dog,
 wearing the smallest hat, just watches. The sleeper calm in the
 middle, the celebration bursting -- and floating -- around him. No
-text needed: the joke reads in one glance.
+text needed: the joke reads in one glance. Second-look detail: the
+fork is already in grandpa's hand -- he was ready for cake, just not
+awake for it.
 
 ## Run
 
